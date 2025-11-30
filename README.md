@@ -54,7 +54,5 @@ Conclusion:
        This project helped me practice full Git workflow including:
         Local repository management
          Branching strategies
-
-Handling conflicts
-
-Working with GitHub remotes
+         Handling conflicts
+          Working with GitHub remotes
